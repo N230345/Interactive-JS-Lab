@@ -78,6 +78,120 @@
     </button>
 </section>
 
+
+<!-- MODULE 3: JAVASCRIPT EVENTS -->
+<section id="JavaScript Events">
+    <h2>JavaScript Events</h2>
+    <p>Demonstrating mouse, keyboard, form and window events.</p>
+
+    <h3>Mouse Events</h3>
+    <div id="mouseEventBox">
+        Click, double-click or hover over this box
+    </div>
+    <p id="mouseEventOutput"></p>
+
+    <h3>Keyboard Events</h3>
+    <input type="text" id="keyboardInput"
+           placeholder="Type something here">
+    <p id="keyboardOutput"></p>
+
+    <h3>Form Events</h3>
+    <form id="demoOrderForm">
+        <input type="text" id="studentName"
+               placeholder="Enter your name" required>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="formOutput"></p>
+
+    <h3>Window Events</h3>
+    <p id="windowOutput">Waiting for window event...</p>
+</section>
+
+
+<!-- MODULE 4: EVENT TRIGGERS -->
+<section id="JavaScript Event Triggers">
+    <h2>JavaScript Event Triggers</h2>
+
+    <h3>Inline Event Handling</h3>
+    <button onclick="inlineEventDemo()">
+        Inline Event
+    </button>
+
+    <h3>DOM Event Property</h3>
+    <button id="domEventBtn">
+        DOM Event Property
+    </button>
+
+    <h3>addEventListener()</h3>
+    <button id="addListenerBtn">
+        Add Event Listener
+    </button>
+
+    <h3>removeEventListener()</h3>
+    <button id="removeListenerBtn">
+        Remove Event Listener
+    </button>
+
+    <h3>Programmatic click()</h3>
+    <button id="automaticClickBtn">
+        Trigger Click Automatically
+    </button>
+
+    <h3>dispatchEvent()</h3>
+    <button id="dispatchBtn">
+        Dispatch Event
+    </button>
+
+    <h3>CustomEvent()</h3>
+    <button id="customEventBtn">
+        Trigger Custom Event
+    </button>
+
+    <p id="triggerOutput"></p>
+</section>
+
+
+<!-- MODULE 5: POPUP BOXES -->
+<section id="JavaScript Popup Boxes">
+    <h2>JavaScript Popup Boxes</h2>
+
+    <button id="alertBtn">Show Alert</button>
+    <button id="confirmBtn">Show Confirm</button>
+    <button id="promptBtn">Show Prompt</button>
+
+    <p id="popupOutput"></p>
+</section>
+
+
+<!-- CAMPUS CANTEEN APPLICATION -->
+<section id="Food Menu & Shopping Cart">
+    <h2>Campus Canteen Ordering System</h2>
+
+    <h3>Food Menu</h3>
+
+    <input type="text" id="foodSearch"
+           placeholder="Search food items...">
+
+    <div id="foodMenu"></div>
+
+    <h3>Shopping Cart</h3>
+
+    <div id="cartItems"></div>
+
+    <p>Subtotal: ₹<span id="cartSubtotal">0.00</span></p>
+    <p>GST (5%): ₹<span id="cartGST">0.00</span></p>
+    <p>Discount (10%): ₹<span id="cartDiscount">0.00</span></p>
+
+    <h3>
+        Final Total: ₹<span id="cartTotal">0.00</span>
+    </h3>
+
+    <button id="placeOrderBtn">Place Order</button>
+
+    <p id="orderOutput"></p>
+</section>
+
+
             </main>
         <script src="script.js"></script>
 </body>

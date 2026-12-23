@@ -101,3 +101,92 @@ button:hover {
 button:active {
     transform: scale(0.97);
 }
+
+
+/* Module 3: Mouse Event Box */
+#mouseEventBox {
+    background-color: #e2e8f0;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Input Fields */
+input {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+    max-width: 100%;
+}
+
+/* Food Menu */
+#foodMenu {
+    margin: 20px 0;
+}
+
+.food-card {
+    background-color: #f1f5f9;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 7px;
+}
+
+.food-card:hover {
+    background-color: #dbeafe;
+}
+
+.food-card h3 {
+    margin-top: 0;
+}
+
+/* Shopping Cart */
+#cartItems {
+    margin: 15px 0;
+}
+
+.cart-row {
+    background-color: #f1f5f9;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 6px;
+}
+
+.cart-row button {
+    margin: 5px 5px 5px 0;
+}
+
+/* Event Output Messages */
+#mouseEventOutput,
+#keyboardOutput,
+#formOutput,
+#windowOutput,
+#triggerOutput,
+#popupOutput,
+#orderOutput {
+    margin-top: 12px;
+    color: #334e68;
+}
+
+/* Small Screen Adjustment */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
