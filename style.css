@@ -1,4 +1,4 @@
-
+/* General Styling */
 * {
     margin: 0;
     padding: 0;
@@ -11,24 +11,29 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f3f5f9;
-    color: #263247;
+    background-color: #f0edf8;
+    color: #302943;
+    line-height: 1.6;
 }
 
 /* Header */
 .header {
-    background-color: #1e293b;
-    padding: 18px 35px;
+    background: linear-gradient(110deg, #241b3d, #493467);
+    padding: 20px 40px;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 25px;
+    box-shadow: 0 4px 12px rgba(36, 27, 61, 0.2);
 }
 
+/* Logo */
 .logo a {
     color: #ffffff;
     text-decoration: none;
-    font-size: 25px;
+    font-size: 30px;
     font-weight: bold;
+    letter-spacing: 3px;
 }
 
 /* Navigation */
@@ -40,123 +45,188 @@ body {
 }
 
 .nav a {
-    color: #e2e8f0;
+    color: #e9e1f5;
     text-decoration: none;
     font-size: 14px;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
     transition: 0.3s;
 }
 
 .nav a:hover {
-    color: #ecda36;
+    color: #facc6b;
+    border-bottom: 2px solid #facc6b;
 }
 
 /* Main Content */
 main {
-    padding: 10px;
-   
+    padding: 25px 20px;
 }
 
-/* Sections */
+/* Module Sections */
 section {
-    background-color: #c79c9c;
-    padding: 30px;
+    background-color: #ffffff;
+    padding: 35px;
     margin: 25px auto;
-    max-width: 1000px;
-    border-radius: 5px;
+    max-width: 1050px;
+    border-radius: 12px;
+    border-left: 5px solid #8061b0;
+    box-shadow: 0 4px 16px rgba(65, 45, 100, 0.09);
 }
 
 /* Headings */
 h2 {
-    color: #1e3a5f;
+    color: #493467;
+    font-size: 26px;
     margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e5dcf3;
 }
 
 h3 {
-    color: #334e68;
-    margin: 20px 0 10px;
+    color: #594574;
+    font-size: 18px;
+    margin: 22px 0 10px;
 }
 
 /* Paragraphs */
 p {
-    color: #64748b;
-    margin-bottom: 15px;
+    color: #625b70;
+    margin-bottom: 12px;
+    font-size: 15px;
 }
 
 /* Buttons */
 button {
-    background-color: #5276a7;
-    color: white;
-    padding: 10px 18px;
+    background-color: #7353a3;
+    color: #ffffff;
+    padding: 11px 20px;
     border: none;
-    border-radius: 5px;
+    border-radius: 7px;
     font-size: 14px;
+    font-weight: 500;
     cursor: pointer;
     transition: 0.3s;
 }
 
 button:hover {
-    background-color: #34547e;
+    background-color: #51357e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(81, 53, 126, 0.2);
 }
 
 button:active {
     transform: scale(0.97);
 }
 
-
-/* Module 3: Mouse Event Box */
-#mouseEventBox {
-    background-color: #e2e8f0;
-    padding: 25px;
-    margin: 15px 0;
-    border-radius: 6px;
-    cursor: pointer;
-    text-align: center;
-}
-
 /* Input Fields */
 input {
-    padding: 10px;
+    padding: 12px 15px;
     margin: 10px 0;
-    border: 1px solid #cbd5e1;
-    border-radius: 5px;
+    border: 1px solid #c9bddc;
+    border-radius: 7px;
+    background-color: #faf8ff;
+    color: #302943;
     font-size: 14px;
     max-width: 100%;
 }
 
+input:focus {
+    outline: none;
+    border-color: #7353a3;
+    box-shadow: 0 0 0 3px rgba(115, 83, 163, 0.12);
+}
+
+/* Mouse Event Box */
+#mouseEventBox {
+    background-color: #e2e8f0;
+    color: #302943;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Popup Buttons */
+#alertBtn,
+#confirmBtn,
+#promptBtn {
+    margin: 5px 5px 5px 0;
+}
+
 /* Food Menu */
 #foodMenu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
     margin: 20px 0;
 }
 
+/* Food Cards */
 .food-card {
-    background-color: #f1f5f9;
-    padding: 18px;
-    margin: 12px 0;
-    border-radius: 7px;
+    flex: 1 1 220px;
+    background-color: #f4effc;
+    padding: 20px;
+    border: 1px solid #ded3ee;
+    border-radius: 10px;
+    transition: 0.3s;
 }
 
 .food-card:hover {
-    background-color: #dbeafe;
+    background-color: #e9dff8;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(65, 45, 100, 0.1);
 }
 
 .food-card h3 {
-    margin-top: 0;
+    margin: 0 0 10px;
+    color: #493467;
+}
+
+.food-card p {
+    color: #7353a3;
+    font-weight: bold;
 }
 
 /* Shopping Cart */
 #cartItems {
     margin: 15px 0;
+    color: #625b70;
 }
 
 .cart-row {
-    background-color: #f1f5f9;
-    padding: 15px;
-    margin: 10px 0;
-    border-radius: 6px;
+    background-color: #f4effc;
+    padding: 18px;
+    margin: 12px 0;
+    border: 1px solid #ded3ee;
+    border-radius: 8px;
 }
 
 .cart-row button {
     margin: 5px 5px 5px 0;
+}
+
+/* Remove Button */
+.cart-row button:last-child {
+    background-color: #b84b65;
+}
+
+.cart-row button:last-child:hover {
+    background-color: #96374e;
+}
+
+/* Final Order Button */
+#placeOrderBtn {
+    background-color: #493467;
+    padding: 12px 25px;
+    margin-top: 10px;
+}
+
+#placeOrderBtn:hover {
+    background-color: #302043;
 }
 
 /* Event Output Messages */
@@ -168,18 +238,21 @@ input {
 #popupOutput,
 #orderOutput {
     margin-top: 12px;
-    color: #334e68;
+    color: #65478e;
+    font-weight: 500;
 }
 
-/* Small Screen Adjustment */
+/* Responsive Design */
 @media (max-width: 768px) {
     .header {
         flex-direction: column;
-        gap: 15px;
+        padding: 18px;
+        gap: 12px;
     }
 
     .nav {
         justify-content: center;
+        gap: 12px;
     }
 
     main {
@@ -187,6 +260,15 @@ input {
     }
 
     section {
-        padding: 20px;
+        padding: 22px;
+        margin: 18px auto;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    button {
+        margin-bottom: 5px;
     }
 }
