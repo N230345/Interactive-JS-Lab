@@ -1,3 +1,4 @@
+
 /* General Styling */
 * {
     margin: 0;
@@ -11,20 +12,20 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0edf8;
+    background-color: #facfb6;
     color: #302943;
     line-height: 1.6;
 }
 
 /* Header */
 .header {
-    background: linear-gradient(110deg, #241b3d, #493467);
+    background: linear-gradient(110deg, #a11212, #d3290c);
     padding: 20px 40px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
-    box-shadow: 0 4px 12px rgba(36, 27, 61, 0.2);
+    box-shadow: 0 4px 12px rgba(126, 104, 33, 0.2);
 }
 
 /* Logo */
@@ -45,7 +46,7 @@ body {
 }
 
 .nav a {
-    color: #e9e1f5;
+    color: #fff0e5;
     text-decoration: none;
     font-size: 14px;
     padding: 6px 0;
@@ -63,6 +64,45 @@ main {
     padding: 25px 20px;
 }
 
+.home-section {
+    position: relative;
+    min-height: 300px;
+    padding: 70px 30px;
+    background: linear-gradient(110deg, #d84d22, #9c1705);
+    color: white;
+    overflow: hidden;
+}
+
+#particles-js {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.home-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.home-content h1 {
+    color: white;
+    font-size: 32px;
+}
+
+.home-content h2 {
+    color: #f8d0c0;
+    border: none;
+    margin-top: 20px;
+}
+
+.home-content p {
+    color: white;
+}
+
 /* Module Sections */
 section {
     background-color: #ffffff;
@@ -70,21 +110,21 @@ section {
     margin: 25px auto;
     max-width: 1050px;
     border-radius: 12px;
-    border-left: 5px solid #8061b0;
-    box-shadow: 0 4px 16px rgba(65, 45, 100, 0.09);
+    border-left: 5px solid #d99b00;
+    box-shadow: 0 4px 16px rgba(226, 65, 59, 0.233);
 }
 
 /* Headings */
 h2 {
-    color: #493467;
+    color: #a51d0d;
     font-size: 26px;
     margin-bottom: 15px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #e5dcf3;
+    border-bottom: 2px solid #edc78d;
 }
 
 h3 {
-    color: #594574;
+    color: #b33b18;
     font-size: 18px;
     margin: 22px 0 10px;
 }
@@ -98,7 +138,7 @@ p {
 
 /* Buttons */
 button {
-    background-color: #7353a3;
+    background-color: #b51f0e;
     color: #ffffff;
     padding: 11px 20px;
     border: none;
@@ -110,9 +150,9 @@ button {
 }
 
 button:hover {
-    background-color: #51357e;
+    background-color: #8f160a;
     transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(81, 53, 126, 0.2);
+    box-shadow: 0 4px 10px rgba(143, 22, 10, 0.2);
 }
 
 button:active {
@@ -123,9 +163,9 @@ button:active {
 input {
     padding: 12px 15px;
     margin: 10px 0;
-    border: 1px solid #c9bddc;
+    border: 1px solid #edc78d;
     border-radius: 7px;
-    background-color: #faf8ff;
+    background-color: #fffaf5;
     color: #302943;
     font-size: 14px;
     max-width: 100%;
@@ -133,8 +173,8 @@ input {
 
 input:focus {
     outline: none;
-    border-color: #7353a3;
-    box-shadow: 0 0 0 3px rgba(115, 83, 163, 0.12);
+    border-color: #b51f0e;
+    box-shadow: 0 0 0 3px rgba(181, 31, 14, 0.12);
 }
 
 /* Mouse Event Box */
@@ -168,26 +208,26 @@ input:focus {
 /* Food Cards */
 .food-card {
     flex: 1 1 220px;
-    background-color: #f4effc;
+    background-color: #fff4e8;
     padding: 20px;
-    border: 1px solid #ded3ee;
+    border: 1px solid #edc78d;
     border-radius: 10px;
     transition: 0.3s;
 }
 
 .food-card:hover {
-    background-color: #e9dff8;
+    background-color: #ffead1;
     transform: translateY(-3px);
-    box-shadow: 0 4px 10px rgba(65, 45, 100, 0.1);
+    box-shadow: 0 4px 10px rgba(150, 45, 10, 0.1);
 }
 
 .food-card h3 {
     margin: 0 0 10px;
-    color: #493467;
+    color: #a51d0d;
 }
 
 .food-card p {
-    color: #7353a3;
+    color: #a65b12;
     font-weight: bold;
 }
 
@@ -198,10 +238,10 @@ input:focus {
 }
 
 .cart-row {
-    background-color: #f4effc;
+    background-color: #fff4e8;
     padding: 18px;
     margin: 12px 0;
-    border: 1px solid #ded3ee;
+    border: 1px solid #edc78d;
     border-radius: 8px;
 }
 
@@ -220,13 +260,13 @@ input:focus {
 
 /* Final Order Button */
 #placeOrderBtn {
-    background-color: #493467;
+    background-color: #a51d0d;
     padding: 12px 25px;
     margin-top: 10px;
 }
 
 #placeOrderBtn:hover {
-    background-color: #302043;
+    background-color: #741409;
 }
 
 /* Event Output Messages */
@@ -238,7 +278,7 @@ input:focus {
 #popupOutput,
 #orderOutput {
     margin-top: 12px;
-    color: #65478e;
+    color: #a65b12;
     font-weight: 500;
 }
 

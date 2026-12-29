@@ -678,3 +678,113 @@ document.getElementById("placeOrderBtn")
     console.log("Campus Canteen Application Initialized");
 })();
 
+// TYPEWRITER JS
+
+const typewriter = new Typewriter('#typewriter', {
+
+    loop: true,
+    delay: 30,
+    deleteSpeed: 60,
+    cursor: '|'
+
+});
+
+typewriter
+    .typeString("Welcome to RGUKT Canteen!")
+    .pauseFor(1500)
+    .deleteAll()
+
+    .typeString("Order Your Favourite Food!")
+    .pauseFor(1500)
+    .deleteAll()
+
+    .typeString("Fresh Food, Happy Campus!")
+    .pauseFor(1500)
+    .deleteAll()
+
+    .start();
+
+// PARTICLES JS
+
+particlesJS("particles-js", {
+
+    "particles": {
+
+        "number": {
+            "value": 50,
+            "density": {
+                "enable": true,
+                "value_area": 800
+            }
+        },
+
+        "color": {
+            "value": "#faf616"
+        },
+
+        "shape": {
+            "type": "circle"
+        },
+
+        "opacity": {
+            "value": 0.5
+        },
+
+        "size": {
+            "value": 7,
+            "random": true
+        },
+
+        "line_linked": {
+            "enable": false,
+            "distance": 150,
+            "color": "#ffffff",
+            "opacity": 0.3,
+            "width": 1
+        },
+
+        "move": {
+            "enable": true,
+            "speed": 2,
+            "direction": "none",
+            "random": false,
+            "straight": false,
+            "out_mode": "out"
+        }
+    },
+
+    "interactivity": {
+
+        "detect_on": "canvas",
+
+        "events": {
+
+            "onhover": {
+                "enable": true,
+                "mode": "repulse"
+            },
+
+            "onclick": {
+                "enable": true,
+                "mode": "push"
+            },
+
+            "resize": true
+        },
+
+        "modes": {
+
+            "repulse": {
+                "distance": 100,
+                "duration": 0.4
+            },
+
+            "push": {
+                "particles_nb": 4
+            }
+        }
+    },
+
+    "retina_detect": true
+
+});
