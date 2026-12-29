@@ -108,7 +108,7 @@ section {
     background-color: #ffffff;
     padding: 35px;
     margin: 25px auto;
-    max-width: 1050px;
+    max-width: 1200px;
     border-radius: 12px;
     border-left: 5px solid #d99b00;
     box-shadow: 0 4px 16px rgba(226, 65, 59, 0.233);
@@ -119,7 +119,7 @@ h2 {
     color: #a51d0d;
     font-size: 26px;
     margin-bottom: 15px;
-    padding-bottom: 10px;
+    padding-bottom: 8px;
     border-bottom: 2px solid #edc78d;
 }
 

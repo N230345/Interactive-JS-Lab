@@ -36,22 +36,46 @@
         <h2 id="typewriter"></h2>
 
         <p>Delicious food, just a few clicks away!</p>
+        
 
     </div>
 
 </section>
             <section class="JavaScript Variables&Scope" id="JavaScript Variables & Scope">
+                <h2>JavaScript Variables & Scope</h2>
+                <p>
+                    Variables are used to store data that a program needs to work with.
+                    JavaScript provides var, let and const to declare variables.
+                    Scope determines where these variables can be accessed in a program.
+                    In this module, we will explore variable declarations, different
+                    types of scope and how inner functions access variables from
+                    their surrounding functions.
+                </p>
                 <h3>Demonstrating var, let and const</h3>
+                <p>
+                    Explore how var, let and const differ in declaration,
+                    reassignment and scope through practical examples.
+                </p>
 
                 <button id="variableTypesBtn">
              Demonstrate Variable Types
                 </button>
             <h3>Demonstrating Different Types of Scope</h3>
+            <p>
+                Scope defines the accessibility of variables.
+                Learn how global, function and block scope control
+                where a variable can be used.
+            </p>
 
             <button id="scopeBtn">
              Demonstrate Scope
             </button>
             <h3>Demonstrating Lexical Scope</h3>
+            <p>
+                Lexical scope allows an inner function to access variables
+                declared in its outer function. This example demonstrates
+                how JavaScript remembers the surrounding environment.
+            </p>
 
             <button id="lexicalBtn">
                 Explore Lexical Scope
@@ -61,34 +85,47 @@
 <section id="JavaScript Functions" class="JavaScriptFunctions">
     <h2>JavaScript Functions</h2>
 
-    <p>Explore different types of JavaScript functions through practical examples.</p>
+    <p>
+    Functions are reusable blocks of code designed to perform
+    specific tasks. They help divide a program into smaller,
+    manageable parts and avoid repeating the same code.
+    Explore different ways to create functions, pass values
+    and return results through the examples below.
+    </p>
 
     <h3>1. Function Declaration</h3>
+    <p>
+        	A named function defined using the function keyword. It can be called by its name to execute its code.
+        </p>
     <button id="functionDeclarationBtn">
         Execute Function Declaration
     </button>
 
     <h3>2. Function Expression</h3>
+    <p>	A function stored inside a variable, allowing it to be used like other values</p>
     <button id="functionExpressionBtn">
         Execute Function Expression
     </button>
 
     <h3>3. Arrow Function</h3>
+    <p>	A shorter way of writing functions using the => syntax.</p>
     <button id="arrowFunctionBtn">
         Execute Arrow Function
     </button>
 
     <h3>4. Anonymous Function</h3>
+    <p>	A function without a name, commonly used as a callback or assigned to a variable.</p>
     <button id="anonymousFunctionBtn">
         Execute Anonymous Function
     </button>
 
     <h3>5. Immediately Invoked Function Expression</h3>
+    <p>A function that executes immediately after it is defined.</p>
     <button id="iifeBtn">
         Execute IIFE
     </button>
     <h3>6. Functions with and without Parameters and Return Values</h3>
-
+    <p>Parameters receive input values, while return statements send results back to the place where the function was called.</p>
     <button id="parameterReturnBtn">
         Demonstrate Parameter and Return Types
     </button>
@@ -126,39 +163,52 @@
 
 <!-- MODULE 4: EVENT TRIGGERS -->
 <section id="JavaScript Event Triggers">
+   
     <h2>JavaScript Event Triggers</h2>
-
+ <p>
+    JavaScript provides different ways to trigger and handle events.
+    Events can be handled directly in HTML, through DOM properties
+    or using addEventListener(). We can also trigger events
+    programmatically without requiring direct user interaction.
+</p>
     <h3>Inline Event Handling</h3>
+    <p>Handles an event directly inside an HTML element using an event attribute.</p>
     <button onclick="inlineEventDemo()">
         Inline Event
     </button>
 
     <h3>DOM Event Property</h3>
+    <p>Assigns a JavaScript function to an element's event property.</p>
     <button id="domEventBtn">
         DOM Event Property
     </button>
 
     <h3>addEventListener()</h3>
+    <p>	Attaches an event handler to an element without modifying its HTML.</p>
     <button id="addListenerBtn">
         Add Event Listener
     </button>
 
     <h3>removeEventListener()</h3>
+    <p>	Removes a previously registered event handler.</p>
     <button id="removeListenerBtn">
         Remove Event Listener
     </button>
 
     <h3>Programmatic click()</h3>
+    <p>	Triggers an element's click action through JavaScript.</p>
     <button id="automaticClickBtn">
         Trigger Click Automatically
     </button>
 
     <h3>dispatchEvent()</h3>
+    <p>Manually dispatches an event on a specified element.</p>
     <button id="dispatchBtn">
         Dispatch Event
     </button>
 
     <h3>CustomEvent()</h3>
+    <p>Creates custom events that can carry additional information.</p>
     <button id="customEventBtn">
         Trigger Custom Event
     </button>
@@ -170,7 +220,7 @@
 <!-- MODULE 5: POPUP BOXES -->
 <section id="JavaScript Popup Boxes">
     <h2>JavaScript Popup Boxes</h2>
-
+>
     <button id="alertBtn">Show Alert</button>
     <button id="confirmBtn">Show Confirm</button>
     <button id="promptBtn">Show Prompt</button>
