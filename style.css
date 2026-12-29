@@ -12,7 +12,7 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #facfb6;
+    background-color: #f8e4d9;
     color: #302943;
     line-height: 1.6;
 }
@@ -90,11 +90,11 @@ main {
 
 .home-content h1 {
     color: white;
-    font-size: 32px;
+    font-size: 28px;
 }
 
 .home-content h2 {
-    color: #f8d0c0;
+    color: #ffdf2c;
     border: none;
     margin-top: 20px;
 }

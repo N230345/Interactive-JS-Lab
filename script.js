@@ -474,6 +474,16 @@ function displayCanteenMenu(searchText = "") {
 
         menuContainer.appendChild(card);
     });
+     // Initialize Vanilla Tilt
+    VanillaTilt.init(
+        menuContainer.querySelectorAll(".food-card"),
+        {
+            max: 10,
+            speed: 600,
+            glare: true,
+            "max-glare": 0.7
+        }
+    );
 }
 
 
